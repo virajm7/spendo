@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "988635155084",
+    "project_id": "autospend-7af05",
+    "storage_bucket": "autospend-7af05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988635155084:android:2948831895d097244189a9",
+        "android_client_info": {
+          "package_name": "com.example.autospendapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "988635155084-g6rko4pdi6v2f70iqfs2su8llfg2ovqg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.autospendapp",
+            "certificate_hash": "9079d14dee47fd3495b11c8e2b7e8461231deb4f"
+          }
+        },
+        {
+          "client_id": "988635155084-i77g0rkbm5ms795st6demeujru2qjg23.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDbQr__9MK7_QOk-_WjIDiQRl8y9tLC68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "988635155084-i77g0rkbm5ms795st6demeujru2qjg23.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "988635155084-m6a4p51rppjecnaqfope75osddjgheo8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.spendo.spendo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988635155084:android:c6595a2a60ca485f4189a9",
+        "android_client_info": {
+          "package_name": "com.spendo.spendo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "988635155084-tsi514oat6uujenm9pl96rbg0lvpbth0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.spendo.spendo",
+            "certificate_hash": "9079d14dee47fd3495b11c8e2b7e8461231deb4f"
+          }
+        },
+        {
+          "client_id": "988635155084-i77g0rkbm5ms795st6demeujru2qjg23.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDbQr__9MK7_QOk-_WjIDiQRl8y9tLC68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "988635155084-i77g0rkbm5ms795st6demeujru2qjg23.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "988635155084-m6a4p51rppjecnaqfope75osddjgheo8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.spendo.spendo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
